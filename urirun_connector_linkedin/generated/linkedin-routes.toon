@@ -1,0 +1,7 @@
+# wellmanifest.registry/toon@1 projection=LINKEDIN_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[5]{id,uri,source_kind,effects}:
+  linkedin://host/doctor/query/report,linkedin://host/doctor/query/report,connector,read
+  linkedin://host/post/command/draft,linkedin://host/post/command/draft,connector,write
+  linkedin://host/post/command/publish,linkedin://host/post/command/publish,connector,write
+  linkedin://host/post/query/list,linkedin://host/post/query/list,connector,read
+  linkedin://host/profile/query/read,linkedin://host/profile/query/read,connector,read

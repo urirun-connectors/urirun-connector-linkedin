@@ -1,0 +1,74 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:41e225ce662dd22f409c951b05fb718cc1296ee6e0e832f01a8f11616bfd9255",
+      "effects": [
+        "read"
+      ],
+      "id": "linkedin://host/doctor/query/report",
+      "scheme": "linkedin",
+      "source_id": "LINKEDIN_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_linkedin/connector.manifest.json",
+      "uri": "linkedin://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:41e225ce662dd22f409c951b05fb718cc1296ee6e0e832f01a8f11616bfd9255",
+      "effects": [
+        "write"
+      ],
+      "id": "linkedin://host/post/command/draft",
+      "scheme": "linkedin",
+      "source_id": "LINKEDIN_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_linkedin/connector.manifest.json",
+      "uri": "linkedin://host/post/command/draft"
+    },
+    {
+      "content_sha256": "sha256:41e225ce662dd22f409c951b05fb718cc1296ee6e0e832f01a8f11616bfd9255",
+      "effects": [
+        "write"
+      ],
+      "id": "linkedin://host/post/command/publish",
+      "scheme": "linkedin",
+      "source_id": "LINKEDIN_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_linkedin/connector.manifest.json",
+      "uri": "linkedin://host/post/command/publish"
+    },
+    {
+      "content_sha256": "sha256:41e225ce662dd22f409c951b05fb718cc1296ee6e0e832f01a8f11616bfd9255",
+      "effects": [
+        "read"
+      ],
+      "id": "linkedin://host/post/query/list",
+      "scheme": "linkedin",
+      "source_id": "LINKEDIN_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_linkedin/connector.manifest.json",
+      "uri": "linkedin://host/post/query/list"
+    },
+    {
+      "content_sha256": "sha256:41e225ce662dd22f409c951b05fb718cc1296ee6e0e832f01a8f11616bfd9255",
+      "effects": [
+        "read"
+      ],
+      "id": "linkedin://host/profile/query/read",
+      "scheme": "linkedin",
+      "source_id": "LINKEDIN_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_linkedin/connector.manifest.json",
+      "uri": "linkedin://host/profile/query/read"
+    }
+  ],
+  "entry_count": 5,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "LINKEDIN_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_linkedin/connector.registry.policy",
+  "spec_sha256": "sha256:0d68827112c0a0eefaa953d48e9e17f525ed31ae1da51744f4a20495ed8c4372",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
